@@ -64,6 +64,12 @@ async def get_status_checks():
     return [StatusCheck(**status_check) for status_check in status_checks]
 
 # Include the router in the main app
+from routers.catalog import router as catalog_router
+from routers.library import router as library_router
+
+api_router.include_router(catalog_router)
+api_router.include_router(library_router)
+
 app.include_router(api_router)
 
 app.add_middleware(

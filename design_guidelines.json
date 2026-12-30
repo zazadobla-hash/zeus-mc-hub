@@ -1,0 +1,234 @@
+{
+  "project_name": "ZeusLC",
+  "app_type": "hybrid_fullstack",
+  "concept": "Olimpo dos Mods — Hub & Launcher definitivo para Minecraft Bedrock e Java com estética Dark Gamer, Dourado Divino e Relâmpagos Dinâmicos",
+  "locale": "pt-BR",
+  "colors": {
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#0B0D12",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "link": "#F59E0B",
+          "error": "#EF4444",
+          "success": "#10B981"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#121620",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "link": "#FBBF24",
+          "error": "#F87171",
+          "success": "#34D399"
+        }
+      },
+      {
+        "name": "panel_secondary",
+        "kind": "solid",
+        "bg": "#181D2A",
+        "on_bg": "#F1F5F9",
+        "on_bg_muted": "#A0ABBA",
+        "roles": {
+          "link": "#FBBF24",
+          "error": "#F87171",
+          "success": "#34D399"
+        }
+      },
+      {
+        "name": "inverse",
+        "kind": "solid",
+        "bg": "#FBBF24",
+        "on_bg": "#0B0D12",
+        "on_bg_muted": "#2A2004",
+        "roles": {
+          "link": "#000000",
+          "error": "#7F1D1D",
+          "success": "#064E3B"
+        }
+      },
+      {
+        "name": "hero",
+        "kind": "image",
+        "contrast_against": "#121620",
+        "guarantee": "scrim: linear-gradient(180deg, rgba(11,13,18,0.7) 0%, rgba(11,13,18,0.92) 100%)",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#CBD5E1",
+        "roles": {
+          "link": "#FBBF24",
+          "error": "#EF4444",
+          "success": "#10B981"
+        }
+      },
+      {
+        "name": "glass_card",
+        "kind": "glass",
+        "contrast_against": "#181D2A",
+        "guarantee": "backdrop-blur-xl bg-[#121620]/80 border border-[#F59E0B]/20 shadow-[0_8px_32px_rgba(0,0,0,0.5)]",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "link": "#FBBF24",
+          "error": "#F87171",
+          "success": "#34D399"
+        }
+      }
+    ],
+    "accent": "#F59E0B",
+    "on_accent": "#0B0D12",
+    "theme_tokens": {
+      "zeus_gold_primary": "#F59E0B",
+      "zeus_gold_bright": "#FBBF24",
+      "zeus_gold_glow": "#D97706",
+      "zeus_lightning_cyan": "#38BDF8",
+      "zeus_lightning_blue": "#0284C7",
+      "obsidian_deep": "#080A0E",
+      "obsidian_surface": "#0B0D12",
+      "obsidian_card": "#121620",
+      "obsidian_card_hover": "#1A202E",
+      "obsidian_border": "rgba(245, 158, 11, 0.15)",
+      "obsidian_border_active": "rgba(245, 158, 11, 0.5)"
+    }
+  },
+  "typography": {
+    "font_heading": "'Sora Variable', sans-serif",
+    "font_sans": "'DM Sans Variable', sans-serif",
+    "font_mono": "'JetBrains Mono Variable', monospace",
+    "scale_px": {
+      "display": 56,
+      "h1": 44,
+      "h2": 32,
+      "h3": 22,
+      "body": 16,
+      "caption": 14
+    },
+    "rules": {
+      "headline_tracking": "tracking-tight",
+      "overline_tracking": "tracking-[0.2em] uppercase font-mono text-xs text-amber-400 font-semibold",
+      "body_line_height": "leading-relaxed"
+    }
+  },
+  "entry_surfaces": {
+    "/": "split hero — brand ZeusLC + fast launch status left, quick-play launcher cards and live modrinth search right"
+  },
+  "visual_enhancers": {
+    "lightning_canvas": "Interactive lightning canvas particle/ray background with faint storm clouds and electric discharge when hovering launch buttons",
+    "gold_border_beam": "Tracing beam border on active instance cards (Bedrock & Java) with subtle amber/gold light bleed",
+    "mesh_gradient": "Radial background glow: radial-gradient(circle at 15% 20%, rgba(245,158,11,0.08) 0%, transparent 40%), radial-gradient(circle at 85% 80%, rgba(56,189,248,0.05) 0%, transparent 45%)",
+    "glassmorphism": "backdrop-blur-xl bg-[#121620]/80 border border-amber-500/20 shadow-2xl",
+    "tactical_badges": "High contrast tags for Loader (Forge, Fabric, NeoForge, Quilt, Bedrock Addon) and Game Version (1.21.x, 1.20.x)"
+  },
+  "layouts_and_grids": {
+    "app_shell": "Desktop-first command center with Fixed Sidebar Nav (left: 72px collapsed / 240px expanded), Top Quick-Stats Header with Bedrock status & active downloads, and Main Content Area with generous padding (p-8 to p-12)",
+    "bento_grid_hero": "Hero section with 12-column grid: Col-span-8 for ZeusLC Instant Launcher + Quick Mod Search, Col-span-4 for Bedrock & Java One-Click deep-link cards",
+    "catalog_grid": "Responsive grid (grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6) with direct children and hover micro-lifts",
+    "modal_layout": "Dense 2-column detail modal (Header + Gallery/Summary left, Versions / .jar / .mcaddon download table right)"
+  },
+  "motion": {
+    "hover_lift": "hover:-translate-y-1 transition-transform duration-200 ease-out",
+    "lightning_pulse": "animate-pulse duration-1000",
+    "stagger_fade_in": "staggered entrance animations for mod & addon search results (0.05s step delay)",
+    "play_button_glow": "relative overflow-hidden group hover:shadow-[0_0_25px_rgba(245,158,11,0.6)] transition-all duration-300",
+    "reduced_motion": "supports prefers-reduced-motion with instant fallback transitions"
+  },
+  "accessibility": {
+    "contrast_standard": "All text and interactive glyphs meet WCAG AA (minimum 4.5:1 ratio against background surfaces). Gold buttons use dark obsidian text (#0B0D12) for maximum legibility.",
+    "keyboard_navigation": "Full keyboard focus states with ring-2 ring-amber-400 ring-offset-2 ring-offset-[#0B0D12]",
+    "aria_labels": "Screen-reader descriptive labels on all mod download triggers, deep-links, and version selectors"
+  },
+  "image_urls": {
+    "hero_backgrounds": [
+      {
+        "url": "https://images.unsplash.com/photo-1583459094467-e0db130c0dea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwzfHxsaWdodG5pbmclMjBzdG9ybSUyMG5pZ2h0fGVufDB8fHx8MTc5ODYxNzcyMnww&ixlib=rb-4.1.0&q=85",
+        "description": "Tempestade de raios noturna com relâmpagos brancos e dourados para o banner hero do ZeusLC",
+        "category": "hero_bg"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1429552077091-836152271555?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwxfHxsaWdodG5pbmclMjBzdG9ybSUyMG5pZ2h0fGVufDB8fHx8MTc5ODYxNzcyMnww&ixlib=rb-4.1.0&q=85",
+        "description": "Raio potente de Zeus cortando o céu para background de cartões de lançamento",
+        "category": "lightning_accent_bg"
+      }
+    ],
+    "game_art": [
+      {
+        "url": "https://images.unsplash.com/photo-1662531914405-c037eab676b4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwxfHxtaW5lY3JhZnQlMjBnYW1pbmclMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzk4NjE3NzIyfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Paisagem Minecraft para card da Edição Java e shaders",
+        "category": "java_card_bg"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1656261650870-5c416854f8ba?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwzfHxtaW5lY3JhZnQlMjBnYW1pbmclMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzk4NjE3NzIyfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Cenário Minecraft Bedrock acolhedor e estilizado para cards de Addons",
+        "category": "bedrock_card_bg"
+      }
+    ]
+  },
+  "component_hierarchy": {
+    "app_shell": "/app/frontend/src/App.tsx",
+    "theme_css": "/app/frontend/src/index.css",
+    "pages": {
+      "home": "/app/frontend/src/pages/Home.tsx",
+      "java_mods": "/app/frontend/src/pages/JavaMods.tsx",
+      "bedrock_addons": "/app/frontend/src/pages/BedrockAddons.tsx",
+      "my_library": "/app/frontend/src/pages/Library.tsx",
+      "guides": "/app/frontend/src/pages/Guides.tsx"
+    },
+    "custom_components": [
+      {
+        "name": "ZeusNavbar",
+        "path": "/app/frontend/src/components/ZeusNavbar.tsx",
+        "description": "Barra de navegação lateral e superior com insígnia de relâmpago, estatísticas de downloads e atalhos rápidos"
+      },
+      {
+        "name": "QuickPlayBanner",
+        "path": "/app/frontend/src/components/QuickPlayBanner.tsx",
+        "description": "Banner com botões de inicialização rápida: Minecraft Bedrock (minecraft://) e Java Launcher, com medidor de ping e versão instalada"
+      },
+      {
+        "name": "ModCard",
+        "path": "/app/frontend/src/components/ModCard.tsx",
+        "description": "Card de mod/addon com autor, contagem de downloads, badges de loader (Forge/Fabric/Bedrock) e botão de download direto"
+      },
+      {
+        "name": "ModDetailDialog",
+        "path": "/app/frontend/src/components/ModDetailDialog.tsx",
+        "description": "Modal detalhado com descrição completa, galeria de screenshots, lista de arquivos .jar / .mcaddon e botão de download instantâneo"
+      },
+      {
+        "name": "LibraryManager",
+        "path": "/app/frontend/src/components/LibraryManager.tsx",
+        "description": "Gerenciador 'Minha Biblioteca' com status de download (baixado, pendente, atualizável), exportador de modpack e botão de abrir pasta"
+      },
+      {
+        "name": "InstallationGuide",
+        "path": "/app/frontend/src/components/InstallationGuide.tsx",
+        "description": "Guia passo a passo interativo para instalação de .jar no Java e .mcaddon/.mcpack no Minecraft Bedrock com 1 clique"
+      },
+      {
+        "name": "LightningCanvas",
+        "path": "/app/frontend/src/components/LightningCanvas.tsx",
+        "description": "Efeito sutil e performático de partículas e descargas elétricas no fundo da interface"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. Adicione a classe 'dark' por padrão no index.html e use as fontes '@fontsource-variable/sora' (Headings) e '@fontsource-variable/dm-sans' (Body).",
+    "2. No index.css, defina as variáveis de tema escuro com tons de grafite profundo (#0B0D12, #121620, #181D2A) e acento dourado Zeus (#F59E0B / #FBBF24).",
+    "3. No backend (FastAPI), implemente rotas para busca real e integrada da API pública do Modrinth (https://api.modrinth.com/v2/search) para Mods Java e Addons Bedrock, além de gerenciamento de biblioteca local no MongoDB.",
+    "4. Crie downloads reais que baixem arquivos .jar ou .mcaddon/.mcpack e forneça o link 'minecraft://' para inicialização nativa do Minecraft Bedrock no Windows.",
+    "5. Garanta que todo o texto da interface esteja em Português do Brasil (pt-BR) impecável com termos gamers naturais ('Baixar Mod', 'Instalar Addon', 'Jogar Bedrock', 'Minha Biblioteca', 'Edição Java', 'Versão do Jogo', 'Carregador').",
+    "6. Todos os botões, cartões e links devem ter o atributo 'data-testid' com convenção kebab-case para testes automatizados.",
+    "7. Inclua micro-animações de relâmpago dourado no hover dos botões principais de ação."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": {
+    "visual_depth": "Crie camadas profundas com z-index e bordas semi-transparentes em amber-500/20 e sky-400/20.",
+    "no_center_disease": "Mantenha layout assimétrico com alinhamento à esquerda, números grandes de estatísticas e grids de catálogo fluidos.",
+    "button_styles": "Botões primários com estilo 'Tactical Golden Pill/Shield' com fonte bold, contraste preto/ouro e efeito de brilho no hover.",
+    "empty_states": "Estados vazios devem ter ícones temáticos (Raio de Zeus, Baú do Minecraft) e ações claras de navegação."
+  }
+}
